@@ -1,0 +1,36 @@
+{
+  "packageId": "in.abhyasmitra.parent",
+  "host": "ais-pre-y5nuee26qrc7qquzlmndi5-747055172721.asia-northeast1.run.app",
+  "name": "Abhyasmitra Parent",
+  "launcherName": "Abhyasmitra",
+  "display": "standalone",
+  "themeColor": "#4338ca",
+  "themeColorDark": "#312e81",
+  "navigationColor": "#4338ca",
+  "navigationColorDark": "#1e1b4b",
+  "backgroundColor": "#F8FAFC",
+  "enableNotifications": false,
+  "startUrl": "/?app=parent",
+  "iconUrl": "https://ais-pre-y5nuee26qrc7qquzlmndi5-747055172721.asia-northeast1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-y5nuee26qrc7qquzlmndi5-747055172721.asia-northeast1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "abhyasmitra"
+  },
+  "webManifestUrl": "https://ais-pre-y5nuee26qrc7qquzlmndi5-747055172721.asia-northeast1.run.app/parent-manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableCordovaPlugin": false
+}

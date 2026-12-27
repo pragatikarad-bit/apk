@@ -1,0 +1,27 @@
+========================================================
+ABHYASMITRA PARENT APP — GOOGLE PLAY STORE PUBLISHING CHECKLIST
+========================================================
+
+1. GOOGLE PLAY CONSOLE ACCOUNT:
+   - Developer Account Name: Pragati Education and Welfare Society
+   - Contact Email: pragati.karad@gmail.com
+   - Package Name: in.abhyasmitra.parent
+
+2. BUILD ARTIFACTS:
+   - Android App Bundle (.aab): app-release-bundle.aab (Required for Google Play Store upload)
+   - Signed APK (.apk): app-release-signed.apk (For direct sideloading and testing)
+
+3. DIGITAL ASSET LINKS & TWA VERIFICATION:
+   - Host your public/.well-known/assetlinks.json on your live domain:
+     https://ais-pre-y5nuee26qrc7qquzlmndi5-747055172721.asia-northeast1.run.app/.well-known/assetlinks.json
+   - After uploading your .aab to Google Play Console, copy the SHA-256 certificate fingerprint from Play Console -> App Integrity -> App signing key certificate.
+   - Update PLAY_APP_SHA256_FINGERPRINTS in your server environment variables or public/.well-known/assetlinks.json so Chrome removes the URL bar in the TWA.
+
+4. PRIVACY POLICY:
+   - Hosted at: https://ais-pre-y5nuee26qrc7qquzlmndi5-747055172721.asia-northeast1.run.app/privacy.html
+
+5. SUBMISSION STEPS:
+   - Create a new app in Google Play Console (App name: Abhyasmitra Parent, App type: App, Category: Education).
+   - Complete Store Listing (Short description, Full description, Icon 512x512, Feature graphic 1024x500, Screenshots).
+   - Complete Content Rating questionnaire and Data Safety form.
+   - Upload app-release-bundle.aab to Production or Internal Testing track and submit for review.
