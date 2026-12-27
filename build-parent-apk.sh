@@ -18,7 +18,7 @@ if [ ! -f android.keystore ]; then
     echo "[OK] android.keystore generated."
 fi
 
-echo "[3/3] Building Android App Bundle (.aab) and Signed APK (.apk)...
+echo "[3/3] Building Android App Bundle (.aab) and Signed APK (.apk)..."
 bubblewrap build --manifest ./twa-manifest.json
 
 echo "========================================================"
